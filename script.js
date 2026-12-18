@@ -27,7 +27,7 @@ window.RufflePlayer.config = {
     "scale": "showAll",
     "forceScale": false,
     "frameRate": null,
-    "quality": "high",
+    "quality": "low",
     "splashScreen": true,
     "preferredRenderer": null,
     "openUrlMode": "allow",
